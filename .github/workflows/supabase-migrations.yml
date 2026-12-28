@@ -30,4 +30,4 @@ jobs:
             --password "$SUPABASE_DB_PASSWORD"
 
       - name: Check pending migrations
-        run: supabase db push --dry-run
+        run: supabase db push --dry-run --linked
