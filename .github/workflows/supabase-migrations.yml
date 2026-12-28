@@ -1,3 +1,4 @@
+
 name: Supabase Migration Check
 
 on:
@@ -29,7 +30,7 @@ jobs:
             --project-ref "$SUPABASE_PROJECT_REF" \
             --password "$SUPABASE_DB_PASSWORD"
 
-         - name: Check pending migrations
+      - name: Check pending migrations
         env:
           SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
         run: supabase db push --dry-run --remote
